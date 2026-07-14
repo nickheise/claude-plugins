@@ -1,0 +1,8 @@
+{
+  "name": "dist-builder",
+  "description": "Adds /dist — build a fresh production dist folder (index.html + assets) with a relative base href, in any web project regardless of build tool, package manager, or OS.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nick Heise"
+  }
+}

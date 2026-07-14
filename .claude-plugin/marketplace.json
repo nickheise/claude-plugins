@@ -1,0 +1,17 @@
+{
+  "name": "nickheise-plugins",
+  "owner": {
+    "name": "Nick Heise"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by Nick Heise",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dist-builder",
+      "source": "./dist-builder",
+      "description": "Build a fresh production dist folder (index.html + assets) with a relative base href, in any web project regardless of build tool, package manager, or OS."
+    }
+  ]
+}
