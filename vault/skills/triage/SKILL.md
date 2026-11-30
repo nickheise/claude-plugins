@@ -7,6 +7,6 @@ disable-model-invocation: true
 # Triage
 
 1. Read this session's vault `_rules/triage.md` (the session-start note names the vault) and follow it for every note in `Inbox/`.
-2. Commit per the vault's `_rules/capture.md` on a `capture/triage-<YYYY-MM-DD>` branch and push.
+2. Commit and push exactly as the vault's `_rules/capture.md` says: its branch, its message format.
 
 Done when every Inbox note is moved or carries `suggested` and `reason`.

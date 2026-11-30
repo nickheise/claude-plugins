@@ -1,7 +1,7 @@
 {
   "name": "vault",
   "description": "Connects Claude Code sessions to Nick's Obsidian vaults (Personal, Anthem, Work): routes each session to the right vault, captures as you work, and adds save-links, /checkpoint and /triage.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Nick Heise"
   }
